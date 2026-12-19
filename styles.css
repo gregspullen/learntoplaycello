@@ -474,3 +474,8 @@ a:hover {
     margin-top: .8rem;
     color: #666;
 }
+
+h2 + .intro,
+.intro + .intro {
+    margin-top: 1.5rem;
+}
