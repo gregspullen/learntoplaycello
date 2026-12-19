@@ -80,17 +80,9 @@ body {
     font-size: .95rem;
     letter-spacing: .08em;
     text-transform: uppercase;
-}
 
-.main-nav a {
-    color: #2d2b28;
-    text-decoration: none;
-    transition: color .2s ease;
-}
-
-.main-nav a:hover,
-.main-nav a.active {
-    color: #9b6a3d;
+    background: #f4eee8;
+    padding: 12px 24px;
 }
 
 /* =====================================================
